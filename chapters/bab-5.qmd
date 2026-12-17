@@ -1,6 +1,6 @@
 ---
-title: "Uji F dan One-Way ANOVA"                             # Judul utama dokumen
-subtitle: "Practicum 12: Uji F dan One-Way ANOVA"           # Subjudul sesi
+title: "Two-Way ANOVA"                             # Judul utama dokumen
+subtitle: "Practicum 13: Two-Way ANOVA"           # Subjudul sesi
 author: "Saut Bona Sogit Silalahi"                           # Penulis
 date: "`r format(Sys.Date(), '%B %d, %Y')`"                  # Tanggal otomatis
 
