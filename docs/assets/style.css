@@ -605,3 +605,101 @@ section[id^="saut-bona"] > :is(h2, h3, h4),
   margin-left: auto !important;
   margin-right: auto !important;
 }
+
+/* =========================================================
+   NAVIGASI BAB (sebelumnya / selanjutnya) + BAGIAN BAWAH
+   ========================================================= */
+
+/* Wadah navigasi: transparan, jarak dari isi */
+nav.page-navigation {
+  background: transparent !important;
+  margin: 2.5rem 0 1rem;
+  padding: 0;
+}
+
+/* Tombol kaca Aero */
+nav.page-navigation .nav-page a,
+nav.page-navigation .pagination-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 20px;
+  color: #000000 !important;
+  font-family: var(--fa-display);
+  font-weight: 700;
+  text-decoration: none;
+  background: var(--fa-gloss), linear-gradient(180deg, #E4F9FF 0%, #9BDCFB 100%) !important;
+  border: 1px solid #FFFFFF;
+  border-radius: 999px;
+  box-shadow:
+    0 4px 12px rgba(8, 72, 130, .30),
+    inset 0 0 0 1px rgba(110, 201, 247, .55),
+    inset 0 1px 0 #FFFFFF;
+  transition: transform .2s ease, box-shadow .2s ease, background .2s ease;
+}
+
+/* Teks dan panah selalu hitam */
+nav.page-navigation .nav-page-text,
+nav.page-navigation .nav-page a .bi,
+nav.page-navigation .nav-page a i,
+nav.page-navigation .nav-page a span {
+  color: #000000 !important;
+}
+nav.page-navigation .nav-page a .bi::before {
+  color: #000000 !important;
+}
+
+/* Hover: berpendar hijau-aqua */
+nav.page-navigation .nav-page a:hover,
+nav.page-navigation .pagination-link:hover {
+  color: #000000 !important;
+  text-shadow: none;
+  background: var(--fa-gloss), linear-gradient(180deg, #E9FFD2 0%, #9FE06A 100%) !important;
+  transform: translateY(-2px);
+  box-shadow:
+    0 8px 18px rgba(8, 72, 130, .35),
+    0 0 14px rgba(189, 238, 255, .95),
+    inset 0 0 0 1px #FFFFFF;
+}
+
+/* ---------- Bagian bawah halaman: tidak lagi putih polos ---------- */
+html, body {
+  min-height: 100%;
+}
+
+/* Hilangkan latar putih bawaan Bootstrap/Quarto di area bawah */
+#quarto-content,
+.page-columns,
+.page-layout-article,
+.quarto-container,
+main.content {
+  background: transparent !important;
+}
+
+/* Footer kaca dengan nuansa langit ke rumput */
+footer.footer,
+.nav-footer {
+  background:
+    var(--fa-gloss),
+    linear-gradient(180deg, rgba(189, 238, 255, .75) 0%, rgba(168, 228, 255, .7) 40%, rgba(143, 214, 63, .85) 100%) !important;
+  -webkit-backdrop-filter: blur(14px) saturate(150%);
+  backdrop-filter: blur(14px) saturate(150%);
+  border-top: 2px solid #FFFFFF !important;
+  box-shadow: 0 -6px 22px rgba(8, 72, 130, .18), inset 0 1px 0 #FFFFFF;
+  color: var(--fa-navy) !important;
+  font-family: var(--fa-font);
+  padding: 18px 0;
+  margin-top: 24px;
+}
+footer.footer a,
+.nav-footer a,
+footer.footer .nav-footer-center,
+footer.footer .nav-footer-left,
+footer.footer .nav-footer-right {
+  color: var(--fa-navy) !important;
+}
+
+/* Ruang ekstra di dasar halaman agar bukit hijau latar tetap terlihat */
+#quarto-content {
+  padding-bottom: 60px;
+}
