@@ -242,8 +242,6 @@ body {
 
 /* =========================================================
    TEMA WINDOWS FRUTIGER AERO
-   Menimpa warna dari CSS pondasi di atas.
-   Untuk kembali ke tema lama, hapus blok ini sampai akhir file.
    ========================================================= */
 
 :root {
@@ -393,11 +391,7 @@ a:hover { color: #0A84DB; text-shadow: 0 0 8px rgba(110, 201, 247, .9); }
 .zoom-link:hover { transform: translateY(-3px); }
 p.zoom-text { color: #24577F !important; }
 
-/* ---------- Ikon GitHub, LinkedIn, Email (orb kaca Frutiger Aero) ----------
-   Bola kaca mengilap ala Windows Vista/7: kilau lengkung di atas,
-   pendar di dasar, rim putih tebal, dan bayangan lembut.
-   object-position menyembunyikan gambar lama, lalu orb tampil
-   sebagai background. Ikon font (bi / fa) juga ikut diganti. */
+/* ---------- Ikon GitHub, LinkedIn, Email (orb kaca Frutiger Aero) ---------- */
 
 /* Warna tiap orb: terang, tengah, gelap */
 a[href*="github.com"]   { --orb-a: #D4F4FF; --orb-b: #4C7DB8; --orb-c: #11284A; --glyph: var(--glyph-github); }
@@ -728,4 +722,59 @@ footer.footer .nav-footer-right {
 /* Ruang ekstra di dasar halaman agar bukit hijau latar tetap terlihat */
 #quarto-content {
   padding-bottom: 60px;
+}
+
+/* =========================================================
+   SCROLL DAFTAR BAB (sidebar kiri)
+   - ujung atas dan bawah memudar, tidak terpotong tajam
+   - scrollbar tipis bergaya kaca, bukan balok putih
+   - bab terakhir bisa digulir sampai benar-benar terlihat
+   ========================================================= */
+
+#quarto-sidebar .sidebar-menu-container {
+  overflow-y: auto;
+  padding: 20px 6px 56px 6px;
+  scroll-behavior: smooth;
+  scroll-padding: 48px 0;
+  overscroll-behavior: contain;
+
+  /* Pudar di tepi atas dan bawah */
+  -webkit-mask-image: linear-gradient(180deg, transparent 0, #000 26px, #000 calc(100% - 52px), transparent 100%);
+  mask-image: linear-gradient(180deg, transparent 0, #000 26px, #000 calc(100% - 52px), transparent 100%);
+
+  /* Firefox */
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, .55) transparent;
+}
+
+/* Chrome, Edge, Safari: menimpa scrollbar global khusus di sidebar */
+#quarto-sidebar .sidebar-menu-container::-webkit-scrollbar {
+  width: 8px;
+}
+#quarto-sidebar .sidebar-menu-container::-webkit-scrollbar-track {
+  background: transparent;
+  border: 0;
+}
+#quarto-sidebar .sidebar-menu-container::-webkit-scrollbar-thumb {
+  background: linear-gradient(90deg, rgba(255, 255, 255, .75), rgba(189, 238, 255, .55));
+  border: 1px solid rgba(255, 255, 255, .85);
+  border-radius: 8px;
+  box-shadow: 0 0 6px rgba(189, 238, 255, .7);
+}
+#quarto-sidebar .sidebar-menu-container::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(90deg, #FFFFFF, #BDEEFF);
+}
+
+/* Ujung bawah sidebar membulat, serasi dengan panel kaca lain */
+#quarto-sidebar.sidebar,
+.sidebar.sidebar-navigation {
+  border-radius: 0 0 18px 0;
+  border-bottom: 1px solid #FFFFFF;
+}
+
+/* Bab yang sedang aktif tidak ikut terpotong saat menempel di tepi */
+#quarto-sidebar .sidebar-item a.active,
+#quarto-sidebar .sidebar-link.active {
+  position: relative;
+  z-index: 1;
 }
