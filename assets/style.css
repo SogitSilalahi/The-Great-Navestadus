@@ -257,9 +257,10 @@ body {
   --fa-gloss: linear-gradient(180deg, rgba(255,255,255,.85) 0%, rgba(255,255,255,.35) 48%, rgba(255,255,255,0) 50%, rgba(255,255,255,.25) 100%);
   --fa-font: 'Frutiger', 'Segoe UI', 'Myriad Pro', 'Source Sans Pro', Arial, sans-serif;
 
-  --ico-github: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%20width%3D%2264%22%20height%3D%2264%22%3E%3Cdefs%3E%3CradialGradient%20id%3D%22b%22%20cx%3D%2250%25%22%20cy%3D%2278%25%22%20r%3D%2275%25%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23c9f7ff%22/%3E%3Cstop%20offset%3D%22.55%22%20stop-color%3D%22%234a6fa5%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%2314233f%22/%3E%3C/radialGradient%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%22.95%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%22.08%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2232%22%20r%3D%2230%22%20fill%3D%22url%28%23b%29%22%20stroke%3D%22%23fff%22%20stroke-width%3D%222.5%22/%3E%3Cpath%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%224.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20d%3D%22M23%2024L13%2034l10%2010M41%2024l10%2010-10%2010M36%2021l-8%2026%22/%3E%3Cellipse%20cx%3D%2232%22%20cy%3D%2217%22%20rx%3D%2222%22%20ry%3D%2213%22%20fill%3D%22url%28%23g%29%22%20opacity%3D%22.75%22/%3E%3Cellipse%20cx%3D%2232%22%20cy%3D%2255%22%20rx%3D%2214%22%20ry%3D%224%22%20fill%3D%22%23fff%22%20opacity%3D%22.35%22/%3E%3C/svg%3E");
-  --ico-linkedin: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%20width%3D%2264%22%20height%3D%2264%22%3E%3Cdefs%3E%3CradialGradient%20id%3D%22b%22%20cx%3D%2250%25%22%20cy%3D%2278%25%22%20r%3D%2275%25%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23b8f4ff%22/%3E%3Cstop%20offset%3D%22.55%22%20stop-color%3D%22%231798e0%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23064a9c%22/%3E%3C/radialGradient%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%22.95%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%22.08%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2232%22%20r%3D%2230%22%20fill%3D%22url%28%23b%29%22%20stroke%3D%22%23fff%22%20stroke-width%3D%222.5%22/%3E%3Cg%20stroke%3D%22%23fff%22%20stroke-width%3D%223.5%22%20fill%3D%22%23fff%22%3E%3Cpath%20fill%3D%22none%22%20d%3D%22M32%2022L18%2043h28Z%22/%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2223%22%20r%3D%226%22/%3E%3Ccircle%20cx%3D%2219%22%20cy%3D%2243%22%20r%3D%226%22/%3E%3Ccircle%20cx%3D%2245%22%20cy%3D%2243%22%20r%3D%226%22/%3E%3C/g%3E%3Cellipse%20cx%3D%2232%22%20cy%3D%2217%22%20rx%3D%2222%22%20ry%3D%2213%22%20fill%3D%22url%28%23g%29%22%20opacity%3D%22.75%22/%3E%3Cellipse%20cx%3D%2232%22%20cy%3D%2255%22%20rx%3D%2214%22%20ry%3D%224%22%20fill%3D%22%23fff%22%20opacity%3D%22.35%22/%3E%3C/svg%3E");
-  --ico-email: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%20width%3D%2264%22%20height%3D%2264%22%3E%3Cdefs%3E%3CradialGradient%20id%3D%22b%22%20cx%3D%2250%25%22%20cy%3D%2278%25%22%20r%3D%2275%25%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23efffb0%22/%3E%3Cstop%20offset%3D%22.55%22%20stop-color%3D%22%235cc22e%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%231c6b1a%22/%3E%3C/radialGradient%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%22.95%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%22.08%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2232%22%20r%3D%2230%22%20fill%3D%22url%28%23b%29%22%20stroke%3D%22%23fff%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%2214%22%20y%3D%2222%22%20width%3D%2236%22%20height%3D%2225%22%20rx%3D%224%22%20fill%3D%22%23fff%22/%3E%3Cpath%20fill%3D%22none%22%20stroke%3D%22%233f9f27%22%20stroke-width%3D%223%22%20stroke-linejoin%3D%22round%22%20d%3D%22M16%2025l16%2013%2016-13%22/%3E%3Cellipse%20cx%3D%2232%22%20cy%3D%2217%22%20rx%3D%2222%22%20ry%3D%2213%22%20fill%3D%22url%28%23g%29%22%20opacity%3D%22.75%22/%3E%3Cellipse%20cx%3D%2232%22%20cy%3D%2255%22%20rx%3D%2214%22%20ry%3D%224%22%20fill%3D%22%23fff%22%20opacity%3D%22.35%22/%3E%3C/svg%3E");
+  /* Simbol putih untuk ikon orb (SVG) */
+  --glyph-github: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath fill='white' d='M15 14l10 7q7-2 14 0l10-7q3 9 0 17 2 14-17 16-19-2-17-16-3-8 0-17z'/%3E%3Cpath fill='none' stroke='white' stroke-width='4' stroke-linecap='round' d='M26 48q-2 6-8 6M38 48q2 6 8 6'/%3E%3C/svg%3E");
+  --glyph-linkedin: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cg fill='white'%3E%3Ccircle cx='18' cy='18' r='4.8'/%3E%3Crect x='13.5' y='27' width='9' height='21' rx='1'/%3E%3Cpath d='M27 27h8.5v3.5c1.6-2.7 4.4-4 7.8-4 6.7 0 9.7 4.2 9.7 11V48h-9V38.5c0-3-1.2-4.8-3.8-4.8s-4.2 1.8-4.2 4.8V48H27z'/%3E%3C/g%3E%3C/svg%3E");
+  --glyph-email: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='11' y='18' width='42' height='28' rx='4' fill='white'/%3E%3Cpath d='M13 22l19 15 19-15' fill='none' stroke='rgb(63,159,39)' stroke-width='3.5' stroke-linejoin='round' stroke-linecap='round'/%3E%3C/svg%3E");
 }
 
 /* ---------- Latar: langit, gelembung, bukit ---------- */
@@ -392,41 +393,66 @@ a:hover { color: #0A84DB; text-shadow: 0 0 8px rgba(110, 201, 247, .9); }
 .zoom-link:hover { transform: translateY(-3px); }
 p.zoom-text { color: #24577F !important; }
 
-/* ---------- Ikon GitHub, LinkedIn, Email (orb Aero) ----------
+/* ---------- Ikon GitHub, LinkedIn, Email (orb kaca Frutiger Aero) ----------
+   Bola kaca mengilap ala Windows Vista/7: kilau lengkung di atas,
+   pendar di dasar, rim putih tebal, dan bayangan lembut.
    object-position menyembunyikan gambar lama, lalu orb tampil
    sebagai background. Ikon font (bi / fa) juga ikut diganti. */
-a[href*="github.com"]  { --ico: var(--ico-github); }
-a[href*="linkedin.com"] { --ico: var(--ico-linkedin); }
-a[href^="mailto:"]     { --ico: var(--ico-email); }
 
+/* Warna tiap orb: terang, tengah, gelap */
+a[href*="github.com"]   { --orb-a: #D4F4FF; --orb-b: #4C7DB8; --orb-c: #11284A; --glyph: var(--glyph-github); }
+a[href*="linkedin.com"] { --orb-a: #C2F6FF; --orb-b: #1798E0; --orb-c: #05468F; --glyph: var(--glyph-linkedin); }
+a[href^="mailto:"]      { --orb-a: #F2FFB8; --orb-b: #5CC22E; --orb-c: #17601A; --glyph: var(--glyph-email); }
+
+/* Satu "resep" bola kaca untuk semua ikon */
+:is(a[href*="github.com"], a[href*="linkedin.com"], a[href^="mailto:"]) {
+  --orb:
+    var(--glyph) center / 60% no-repeat,
+    radial-gradient(ellipse 46% 27% at 50% 23%, rgba(255,255,255,.97) 0%, rgba(255,255,255,.55) 72%, transparent 74%) no-repeat,
+    radial-gradient(ellipse 62% 36% at 50% 100%, var(--orb-a) 0%, transparent 72%) no-repeat,
+    radial-gradient(circle at 50% 82%, var(--orb-a) 0%, var(--orb-b) 52%, var(--orb-c) 100%);
+  --orb-shadow:
+    0 0 0 1px rgba(5, 50, 100, .55),
+    inset 0 0 0 3px #FFFFFF,
+    inset 0 -7px 12px rgba(255, 255, 255, .35),
+    0 7px 14px rgba(8, 72, 130, .40),
+    0 0 18px rgba(189, 238, 255, .75);
+}
+
+/* Ikon berupa gambar */
 :is(a[href*="github.com"], a[href*="linkedin.com"], a[href^="mailto:"])
 :is(img.zoom-icon, img[src*="github" i], img[src*="linkedin" i], img[src*="mail" i]):not([src*="shields.io"]) {
-  width: 52px !important;
-  height: 52px !important;
+  width: 56px !important;
+  height: 56px !important;
   box-sizing: border-box;
   padding: 0 !important;
   border: 0 !important;
   border-radius: 50%;
-  object-position: -9999px -9999px;
-  background: var(--ico) center / contain no-repeat !important;
-  box-shadow: 0 6px 14px rgba(8, 72, 130, .35);
+  object-position: -9999px -9999px;      /* sembunyikan gambar lama */
+  background: var(--orb) !important;
+  box-shadow: var(--orb-shadow);
+  transition: transform .25s ease, box-shadow .25s ease, filter .25s ease;
 }
 
+/* Ikon berupa font (bi / fa) */
 :is(a[href*="github.com"], a[href*="linkedin.com"], a[href^="mailto:"]):not(.toc-action):not(.toc-actions a):not(.action-links a)
 :is(i.bi, i.fa, i.fas, i.fab, i.fa-solid, i.fa-brands) {
   display: inline-block;
-  width: 1.9em;
-  height: 1.9em;
+  width: 2em;
+  height: 2em;
   vertical-align: middle;
   border-radius: 50%;
-  background: var(--ico) center / contain no-repeat;
-  box-shadow: 0 4px 10px rgba(8, 72, 130, .35);
+  background: var(--orb);
+  box-shadow: var(--orb-shadow);
+  transition: transform .25s ease, filter .25s ease;
 }
 :is(a[href*="github.com"], a[href*="linkedin.com"], a[href^="mailto:"]):not(.toc-action):not(.toc-actions a):not(.action-links a)
 :is(i.bi, i.fa, i.fas, i.fab, i.fa-solid, i.fa-brands)::before { content: "" !important; }
 
+/* Hover: melayang dan berpendar */
 a:is([href*="github.com"], [href*="linkedin.com"], [href^="mailto:"]):hover :is(img, i) {
-  filter: brightness(1.15) drop-shadow(0 0 8px #FFFFFF);
+  transform: translateY(-3px) scale(1.08);
+  filter: brightness(1.12) saturate(1.15) drop-shadow(0 0 10px #FFFFFF);
 }
 
 /* ---------- Kutipan / blok Interpretasi ---------- */
